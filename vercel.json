@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node --check api/home.js && node --check api/session.js && node --check api/workspace.js",
+  "outputDirectory": "public",
+  "functions": { "api/home.js": { "includeFiles": "private/*.html" } },
+  "rewrites": [{ "source": "/", "destination": "/api/home" }]
+}
